@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.222810
+test_cases:
+- expected_values:
+    ENCORE_THROTTLE_POS_CALC: 0
+  response: '7E80462281000'
+- expected_values:
+    ENCORE_THROTTLE_POS_CALC: 39.21569
+  response: '7E80462281064'

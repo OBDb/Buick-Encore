@@ -1,0 +1,23 @@
+command_id: 7E2.7EA.221141
+test_cases:
+- expected_values:
+    ENCORE_IGN_V_V2: 14.1
+  response: 7EA046211418D
+- expected_values:
+    ENCORE_IGN_V_V2: 14.2
+  response: 7EA046211418E
+- expected_values:
+    ENCORE_IGN_V_V2: 14.4
+  response: 7EA0462114190
+- expected_values:
+    ENCORE_IGN_V_V2: 14.5
+  response: 7EA0462114191
+- expected_values:
+    ENCORE_IGN_V_V2: 14.8
+  response: 7EA0462114194
+- expected_values:
+    ENCORE_IGN_V_V2: 14.9
+  response: 7EA0462114195
+- expected_values:
+    ENCORE_IGN_V_V2: 15.1
+  response: 7EA0462114197
