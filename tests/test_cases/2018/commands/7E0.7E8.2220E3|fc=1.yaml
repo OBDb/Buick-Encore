@@ -7,5 +7,5 @@ test_cases:
     ENCORE_BP_ACT: 33.12
   response: 7E8056220E30CF0
 - expected_values:
-    ENCORE_BP_ACT: 61.15
-  response: 7E8056220E317E3
+    ENCORE_BP_ACT: 75.57
+  response: 7E8056220E31D85
