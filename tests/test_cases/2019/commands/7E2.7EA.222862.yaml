@@ -1,0 +1,14 @@
+command_id: 7E2.7EA.222862
+test_cases:
+- expected_values:
+    ENCORE_TRANS_P: 4400
+  response: 7EA056228621130
+- expected_values:
+    ENCORE_TRANS_P: 4862
+  response: 7EA0562286212FE
+- expected_values:
+    ENCORE_TRANS_P: 6144
+  response: 7EA056228621800
+- expected_values:
+    ENCORE_TRANS_P: 21841
+  response: 7EA056228625551

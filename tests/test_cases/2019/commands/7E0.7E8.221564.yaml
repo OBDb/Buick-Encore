@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221564
+test_cases:
+- expected_values:
+    ENCORE_AC_HIGH_SIDE_P: 52.52
+  response: 7E8046215641A
+- expected_values:
+    ENCORE_AC_HIGH_SIDE_P: 54.54
+  response: 7E8046215641B
+- expected_values:
+    ENCORE_AC_HIGH_SIDE_P: 56.56
+  response: 7E8046215641C
+- expected_values:
+    ENCORE_AC_HIGH_SIDE_P: 58.58
+  response: 7E8046215641D
+- expected_values:
+    ENCORE_AC_HIGH_SIDE_P: 60.6
+  response: 7E8046215641E
+- expected_values:
+    ENCORE_AC_HIGH_SIDE_P: 62.62
+  response: 7E8046215641F
+- expected_values:
+    ENCORE_AC_HIGH_SIDE_P: 64.64
+  response: '7E80462156420'
+- expected_values:
+    ENCORE_AC_HIGH_SIDE_P: 68.68
+  response: '7E80462156422'

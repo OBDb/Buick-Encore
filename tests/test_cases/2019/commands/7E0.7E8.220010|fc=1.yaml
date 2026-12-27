@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220010|fc=1
+test_cases:
+- expected_values:
+    ENCORE_MAF: 2.01
+  response: 7E80562001000C9
+- expected_values:
+    ENCORE_MAF: 5.12
+  response: '7E8056200100200'
+- expected_values:
+    ENCORE_MAF: 25.57
+  response: 7E80562001009FD
+- expected_values:
+    ENCORE_MAF: 33.97
+  response: 7E8056200100D45

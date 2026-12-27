@@ -1,0 +1,5 @@
+command_id: 241.641.225007
+test_cases:
+- expected_values:
+    ENCORE_TP_RR_241: 184.25
+  response: 641056250070B84

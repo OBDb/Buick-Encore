@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22328A|fc=1
+test_cases:
+- expected_values:
+    ENCORE_BP_DES: 26.09
+  response: 7E80562328A0A31
+- expected_values:
+    ENCORE_BP_DES: 81.9
+  response: 7E80562328A1FFE
+- expected_values:
+    ENCORE_BP_DES: 107.53
+  response: 7E80562328A2A01
+- expected_values:
+    ENCORE_BP_DES: 141.84
+  response: 7E80562328A3768

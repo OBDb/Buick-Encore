@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221141
+test_cases:
+- expected_values:
+    ENCORE_IGN_1_V: 14.6
+  response: '7E80462114192'
+- expected_values:
+    ENCORE_IGN_1_V: 14.7
+  response: '7E80462114193'
+- expected_values:
+    ENCORE_IGN_1_V: 14.8
+  response: '7E80462114194'

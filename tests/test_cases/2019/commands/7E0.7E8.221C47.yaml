@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221C47
+test_cases:
+- expected_values:
+    ENCORE_14V_POWER_MODULE_V: 14.8
+  response: 7E804621C4794
+- expected_values:
+    ENCORE_14V_POWER_MODULE_V: 14.9
+  response: 7E804621C4795
+- expected_values:
+    ENCORE_14V_POWER_MODULE_V: 15
+  response: 7E804621C4796

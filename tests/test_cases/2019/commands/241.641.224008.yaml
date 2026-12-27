@@ -1,0 +1,5 @@
+command_id: 241.641.224008
+test_cases:
+- expected_values:
+    ENCORE_TID_RL: 2042871758
+  response: 6410762400879C3BFCE

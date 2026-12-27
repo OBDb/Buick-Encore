@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222434
+test_cases:
+- expected_values:
+    ENCORE_AXLE_TQ_DRIVER_REQ: -123
+  response: 7E805622434578B
+- expected_values:
+    ENCORE_AXLE_TQ_DRIVER_REQ: -7
+  response: 7E80562243457FF
+- expected_values:
+    ENCORE_AXLE_TQ_DRIVER_REQ: -5
+  response: '7E8056224345801'
+- expected_values:
+    ENCORE_AXLE_TQ_DRIVER_REQ: 1294
+  response: 7E8056224345D14

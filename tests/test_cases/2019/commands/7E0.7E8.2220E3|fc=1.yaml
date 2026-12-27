@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2220E3|fc=1
+test_cases:
+- expected_values:
+    ENCORE_BP_ACT: 0
+  response: 7E8056220E30000
+- expected_values:
+    ENCORE_BP_ACT: 15.29
+  response: 7E8056220E305F9
+- expected_values:
+    ENCORE_BP_ACT: 41.47
+  response: 7E8056220E31033
