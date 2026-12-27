@@ -1,0 +1,14 @@
+command_id: 7E0.2211A1
+test_cases:
+- expected_values:
+    ENCORE_RUNTM: 239
+  response: 7E8056211A100EF
+- expected_values:
+    ENCORE_RUNTM: 763
+  response: 7E8056211A102FB
+- expected_values:
+    ENCORE_RUNTM: 2564
+  response: 7E8056211A10A04
+- expected_values:
+    ENCORE_RUNTM: 2835
+  response: 7E8056211A10B13

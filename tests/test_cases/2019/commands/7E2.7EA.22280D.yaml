@@ -1,0 +1,8 @@
+command_id: 7E2.7EA.22280D
+test_cases:
+- expected_values:
+    ENCORE_ATF_T_VAR_6: 47
+  response: 7EA0462280D57
+- expected_values:
+    ENCORE_ATF_T_VAR_6: 75
+  response: 7EA0462280D73
