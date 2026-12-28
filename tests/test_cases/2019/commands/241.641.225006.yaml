@@ -1,6 +1,9 @@
 command_id: 241.641.225006
 test_cases:
 - expected_values:
+    ENCORE_TP_FR_241: 225.5
+  response: '641056250060E18'
+- expected_values:
     ENCORE_TP_FR_241: 233.75
   response: 641056250060E9C
 - expected_values:
